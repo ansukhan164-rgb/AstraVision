@@ -1,133 +1,170 @@
 # AstraVision
 AstraVision is an advanced real-time hand tracking and gesture-based interactive system built using Python and web technologies. The project combines computer vision, AI, and modern UI design to create a futuristic augmented reality experience controlled by hand movements.
 ![alt text](image.png)
-📌 Overview
+# 🚀 AstraVision
+
+> An advanced AI-powered computer vision platform for real-time image analysis, object detection, and intelligent visual understanding.
+
+---
+
+## 📌 Overview
+
 AstraVision is a modern computer vision application designed to analyze visual data using artificial intelligence. It combines deep learning models with an intuitive interface to provide accurate and efficient image processing capabilities.
 
 Whether you're building surveillance systems, smart monitoring tools, AI assistants, or automation projects, AstraVision provides a scalable foundation for visual intelligence.
 
-✨ Features
-🎯 Real-time object detection
+---
 
-🧠 AI-powered image recognition
+## ✨ Features
 
-📷 Webcam and image input support
+- 🎯 Real-time object detection
+- 🧠 AI-powered image recognition
+- 📷 Webcam and image input support
+- ⚡ Fast inference and processing
+- 🖥️ User-friendly interface
+- 🔍 Multiple detection modes
+- 📊 Detection confidence scoring
+- 💾 Save and export results
+- 🔄 Cross-platform compatibility
+- 🚀 Easy deployment
 
-⚡ Fast inference and processing
+---
 
-🖥️ User-friendly interface
+## 🛠️ Tech Stack
 
-🔍 Multiple detection modes
+| Technology | Purpose |
+|------------|----------|
+| Python | Core development |
+| OpenCV | Computer vision processing |
+| TensorFlow / PyTorch | Deep learning models |
+| NumPy | Numerical computation |
+| Flask / FastAPI | Backend services |
+| HTML | Frontend structure |
+| CSS | UI styling |
+| JavaScript | Interactive functionality |
 
-📊 Detection confidence scoring
+---
 
-💾 Save and export results
+## 📦 Installation
 
-🔄 Cross-platform compatibility
+### 1️⃣ Clone the Repository
 
-🚀 Easy deployment
-
-🛠️ Tech Stack
-Python
-
-OpenCV
-
-TensorFlow / PyTorch
-
-NumPy
-
-Flask / FastAPI
-
-HTML
-
-CSS
-
-JavaScript
-
-📦 Installation
-Clone Repository
-Bash
-
+```bash
 git clone https://github.com/ansukhan164-rgb/AstraVision.git
 cd AstraVision
-Create Virtual Environment
-Bash
+```
 
+### 2️⃣ Create a Virtual Environment
+
+```bash
 python -m venv venv
-Activate Environment
-Windows:
+```
 
-Bash
+### 3️⃣ Activate the Virtual Environment
 
+#### Windows
+
+```bash
 venv\Scripts\activate
-Linux/Mac:
+```
 
-Bash
+#### Linux / macOS
 
+```bash
 source venv/bin/activate
-Install Dependencies
-Bash
+```
 
+### 4️⃣ Install Dependencies
+
+```bash
 pip install -r requirements.txt
-▶️ Running AstraVision
-Bash
+```
 
+---
+
+## ▶️ Running AstraVision
+
+Run the application:
+
+```bash
 python main.py
+```
+
 or
 
-Bash
+```bash
+python app.py
+```
 
+---
 
+## 🎯 Use Cases
 
-Markdown
+- Smart Surveillance Systems
+- AI-Powered Monitoring
+- Object Detection Projects
+- Face Recognition Applications
+- Industrial Automation
+- Educational AI Projects
+- Computer Vision Research
+- Intelligent Security Solutions
 
-![Dashboard](assets/dashboard.png)
-![Detection](assets/detection.png)
-🎯 Use Cases
-Smart Surveillance
+---
 
-AI Security Systems
+## 🔮 Future Roadmap
 
-Object Detection
+- 🎙️ Voice Assistant Integration
+- 📹 Multi-Camera Support
+- ☁️ Cloud Deployment
+- 📱 Mobile Application
+- 🤖 Custom AI Model Training
+- 🌐 Real-Time Remote Monitoring
 
-Face Recognition
+---
 
-Industrial Monitoring
+## 🤝 Contributing
 
-Educational AI Projects
+Contributions are welcome!
 
-Automation Systems
+1. Fork the repository
+2. Create a feature branch
 
-🔮 Future Roadmap
-Voice Assistant Integration
+```bash
+git checkout -b feature-name
+```
 
-Multi-Camera Support
+3. Commit your changes
 
-Edge AI Deployment
+```bash
+git commit -m "Add new feature"
+```
 
-Custom Model Training
+4. Push to GitHub
 
-Mobile Application
+```bash
+git push origin feature-name
+```
 
-Cloud Synchronization
+5. Open a Pull Request
 
-🤝 Contributing
-Contributions are welcome.
+---
 
-Fork the repository
+## 📄 License
 
-Create a new branch
-
-Commit changes
-
-Push the branch
-
-Open a Pull Request
-
-📄 License
 This project is licensed under the MIT License.
 
-👨‍💻 Author
-Ansar Khan
+---
 
-GitHub: ansukhan164-rgb GitHub Profile
+## 👨‍💻 Author
+
+### Ansar Khan
+
+GitHub: https://github.com/ansukhan164-rgb
+
+---
+
+## ⭐ Support
+
+If you find AstraVision useful, please consider giving this repository a **Star ⭐** and sharing it with others.
+
+**Built with ❤️ using AI and Computer Vision**
